@@ -1,0 +1,17 @@
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logout-btn {
+    width: 100px;
+    height: 40px;
+}
+
+.fullname-class {
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 500px;
+}
