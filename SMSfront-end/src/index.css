@@ -109,3 +109,33 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+
+/* Customized CSS */
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* End */

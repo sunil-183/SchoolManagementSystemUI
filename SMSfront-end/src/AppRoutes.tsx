@@ -1,26 +1,28 @@
-import { BrowserRouter as Router, Route, Routes, BrowserRouter } from 'react-router-dom';
+import { Route, Routes, Navigate } from 'react-router-dom';
 
-import Login from "./authentication/login";
-import Register from "./authentication/register";
-import Dashboard from "./dashboard/dashboard";
-import StudentList from "././students/studentList";
-import AddStudent from "./students/addStudent";
-import EditStudent from "./students/editStudent";
+import Login from "./components/authentication/login";
+import Register from "./components/authentication/register";
+import Dashboard from "./components/dashboard/dashboard";
+import StudentList from "./components/students/studentlist";
+import AddStudent from "./components/students/addstudent";
+import EditStudent from "./components/students/editstudent";
 import ProtectedRoute from "./ProtectedRoutes";
+import Layout from "./components/common/layout";
 
 function AppRoutes() {
     return (
-        <BrowserRouter>
-            <Routes>
-                <Route path="/" element={<Login />} />
-                <Route path="/login" element={<Login />} />
-                <Route path="/register" element={<Register />} />
+        <Routes>
+            <Route path="/" element={<Login />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+
+            <Route element={<Layout />}>
                 <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
                 <Route path="/students" element={<StudentList />} />
                 <Route path="/students/add" element={<AddStudent />} />
                 <Route path="/students/edit/:id" element={<EditStudent />} />
-            </Routes>
-        </BrowserRouter>
+            </Route>
+        </Routes>
     )
 }
 
